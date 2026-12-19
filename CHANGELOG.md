@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this file. Entries
 are grouped by date (UTC) with newest first.
 
+## 2026-12-12
+
+- ADDED: Add Antigravity CLI support to the installer ([PR #108](https://github.com/ponylang/llm-skills/pull/108))
+- CHANGED: Remove general-purpose development process skills ([PR #105](https://github.com/ponylang/llm-skills/pull/105))
+
 ## 2026-12-04
 
 - CHANGED: Insert manual CHANGELOG and release notes entries at the top ([PR #103](https://github.com/ponylang/llm-skills/pull/103))
