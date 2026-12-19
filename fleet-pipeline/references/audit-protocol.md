@@ -1,7 +1,7 @@
 # Audit protocol — six-step personal verification order
 
-Every subagent must execute these six verification steps personally, in order,
-before any delivery claim is accepted. They draw from role-split.md,
+The ORCHESTRATOR — never a subagent, never a delegated verifier — must execute
+these six steps personally, in order, before any delivery claim is accepted. They draw from role-split.md,
 file-inventory.md, and environment-control lessons learned during this
 workshop.
 
@@ -43,7 +43,7 @@ this entire failure class.
 
 After steps 1-4 are satisfied, draft a real bug report. Duplicate-check
 against existing issues. The issue draft must follow the issue-format.md body
-template. Eplok drafts, Albert posts, and the issue number is logged.
+template. the orchestrator drafts, a human maintainer posts, and the issue number is logged.
 
 ### 6. Doc-only claims take the short path (read + verify fix); behavioral claims always get a runnable repro
 

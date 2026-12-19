@@ -90,4 +90,4 @@ deep-searching the whole system.
 ---
 
 *This checklist is reworded for an external audience. All "why it exists"
-incidents are drawn from the source file /home/pony/aslacradio/pony-webframework/fleet/_shared/rules/spawn-contract.md.*
+incidents are drawn from the source file <workspace>/fleet/_shared/rules/spawn-contract.md.*
